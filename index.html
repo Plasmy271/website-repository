@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E.N.R's Portfolio</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css" integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js" integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/" crossorigin="anonymous"></script>
+  <style>
+    body{
+        background-color: lightblue;
+        transition: background-color 0.5s ease-in-out;
+    }
+
+    .card{
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+
+    .card:hover{
+        transform: scale(1.02);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
+        background-color: #f8f9fa;
+        border: 1px solid #0d6efd;
+    }
+  </style>
+  <style>
+    .card-img-fixed{
+        height: 200px;
+        object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar-light bg-info">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">E.N.R's Portfolio</a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarID"
+                    aria-controls="navbarID" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarID">
+                </div>
+            </div>
+        </nav>
+        <div class="container mt-4">
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                        <img src="KIRIN.png" class="card-img-top" alt="KIRIN">
+                            <div class="card-body">
+                                <h5 class="card-title">KIRIN</h5>
+                                <h6 class="card-subtitle mb-2 text-muted ">A prelude to Sanbusaku</h6>
+                                <p class="card-text">Uncover Rin's past, ranging from her birth, all the way up until the first installment of Touhou Sanbusaku.</p>
+                                <button type="button" class="btn btn-primary" data-bg-color="#FFF29A" data-toggle="modal" data-target="#KIRINModal">
+                                Learn More!
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                        <img src="Star.png" class="card-img-top" alt="Star">
+                            <div class="card-body">
+                                <h5 class="card-title">Rise, Blazing Star</h5>
+                                <h6 class="card-subtitle mb-2 text-muted ">A girl who dreams of maigc</h6>
+                                <p class="card-text">Marisa Kirisame is a young girl who dreams of learning forbidden magic. Take a read, and learn how she chases her dreams.</p>
+                                <button type="button" class="btn btn-primary" data-bg-color="#ABFFBC" data-toggle="modal" data-target="#StarModal">
+                                Learn More!
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                        <img src="Sanbusaku.png" class="card-img-top" alt="Sanbusaku">
+                            <div class="card-body">
+                                <h5 class="card-title">Touhou Sanbusaku ~ Shrine Maiden's First Steps</h5>
+                                <h6 class="card-subtitle mb-2 text-muted ">The start of the Hakurei's life</h6>
+                                <p class="card-text">Somebody has destroyed the Hakurei Shrine! Read to follow Reimu Hakurei and her journey to find those responsible for this tragedy!</p>
+                                <button type="button" class="btn btn-primary" data-bg-color="#FFB6B6" data-toggle="modal" data-target="#ReimuModal">
+                                Learn More!
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <form id="contactForm" class="row g-3 needs-validation" novalidate>
+                  <div class="col-md-4">
+                    <label for="validationCustom01" class="form-label">Last Name</label>
+                    <input type="text" class="form-control" id="validationCustom01" required>
+                    <div class="valid-feedback">
+                      Looks good!
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustom02" class="form-label">First Name</label>
+                    <input type="text" class="form-control" id="validationCustom02" required>
+                    <div class="valid-feedback">
+                      Looks good!
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="validationCustomUsername" class="form-label">Email</label>
+                    <div class="input-group">
+                      <input type="text" class="form-control" id="validationCustomUsername" aria-describedby="inputGroupPrepend" required>
+                      <div class="invalid-feedback">
+                        Please insert an email.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="4" required></textarea>
+                    <div class="invalid-feedback">
+                        Please enter a message.
+                    </div>
+                </div>
+                  <div class="col-12">
+                    <button class="btn btn-primary" type="submit">Submit form</button>
+                  </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="KIRINModal" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdrop" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="KIRINModalLabel">KIRIN</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img src="KIRIN.png" class="img-fluid mb-3" alt="KIRIN">
+            <h4>About KIRIN</h4>
+            <p>My first ever proper fanfic project that I was able to fully finish. An 18 chapter long fic that totalled to 82.5K words. It follows the origins of Rin Satsuki, a scrapped character from the Touhou series, for a what-if if she wasn't scrapped from development.</p>
+            <p>Read it in <a href="https://archiveofourown.org/works/41738169/chapters/104708025" target="_blank" rel="noopener noreferrer">AO3</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="StarModal" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdrop" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="StarLabel">Rise, Blazing Star</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img src="Star.png" class="img-fluid mb-3" alt="STAR">
+            <h4>About Rise, Blazing Star</h4>
+            <p>A project involving Marisa Kirisame, Touhou Project's deuteragonist when she was young. Personally, I find the final output somewhat lacking and misleading to the initial summary. If I had the chance, I'd rewrite the last two chapters to include certain other characters to completely cover my basis.</p>
+            <p>Read it in <a href="https://archiveofourown.org/works/55363948" target="_blank" rel="noopener noreferrer">AO3</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="ReimuModal" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdrop" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="ReimuLabel">Touhou Sanbusaku ~ Shrine Maiden's First Steps</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img src="Sanbusaku.png" class="img-fluid mb-3" alt="Sanbusaku">
+            <h4>About Touhou Sanbusaku ~ Shrine Maiden's First Steps</h4>
+            <p>This was the starting work for my first ever multi-work series, Touhou Kako no Jidai. A retelling of the first five Touhou games on the PC-98 system. The Sanbusaku series will cover the first three. Shrine Maiden's First Steps tackles the first game of the series, Highly Responsive to Prayers.</p>
+            <p>As of right now, the series is in indefinite hiatus until further notice due to general writer's block and the lack of motivation.</p>
+            <p>Read it in <a href="https://archiveofourown.org/works/49119718" target="_blank" rel="noopener noreferrer">AO3</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const originalColor = 'lightblue';
+
+            document.querySelectorAll('.modal').forEach(modal => {
+                modal.addEventListener('show.bs.modal', function(event) {
+                    const button = event.relatedTarget;
+                    const newColor = button.getAttribute('data-bg-color');
+                    document.body.style.backgroundColor = newColor;
+                });
+            });
+        
+        document.querySelectorAll('.modal').forEach(modal => {
+            modal.addEventListener('hidden.bs.modal', function() {
+                document.body.style.backgroundColor = originalColor;
+            });;
+        });
+        });
+
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm){
+            contactForm.addEventListener('submit', function(event){
+                event.preventDefault();
+                alert('Thanks for the message! It will be read eventually and be replied to soon.');
+                contactForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>
